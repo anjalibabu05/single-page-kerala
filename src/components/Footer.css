@@ -1,0 +1,10 @@
+.footer-link:hover {
+  color: #00ff7f;
+  text-decoration: underline;
+}
+
+.footer-icon:hover {
+  color: #00ff7f;
+  transform: scale(1.2);
+  transition: transform 0.3s, color 0.3s;
+}
